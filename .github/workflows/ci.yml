@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install pinned, hash-pinned environment
+        run: python -m pip install --upgrade pip && pip install -r requirements.lock
+
+      - name: Run test suite
+        run: python -m pytest
+
+      - name: Fresh-install end-to-end smoke (training protocol)
+        run: |
+          MPLCONFIGDIR=/tmp/mpl python scripts/train.py
+          MPLCONFIGDIR=/tmp/mpl python scripts/evaluate.py
+
+      - name: Regenerate report
+        run: python scripts/generate_report.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metrics-and-artifacts
+          path: |
+            artifacts/metrics/metrics.json
+            artifacts/model/
+            reports/model_report.md

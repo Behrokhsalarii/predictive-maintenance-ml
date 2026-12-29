@@ -1,0 +1,44 @@
+# requirements.lock — fully pinned, hash-pinned environment (G10).
+# Generated from PyPI for Python 3.13 (cp313, manylinux x86_64 wheels).
+# Install:  python -m pip install -r requirements.lock
+# Python:  3.13
+
+numpy==2.3.5 \
+    --hash=sha256:11e06aa0af8c0f05104d56450d6093ee639e15f24ecf62d417329d06e522e017 \
+    # numpy-2.3.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+
+pandas==2.2.3 \
+    --hash=sha256:f3a255b2c19987fbbe62a9dfd6cff7ff2aa9ccab3fc75218fd4b7530f01efa24 \
+    # pandas-2.2.3-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+
+scipy==1.17.1 \
+    --hash=sha256:581b2264fc0aa555f3f435a5944da7504ea3a065d7029ad60e7c3d1ae09c5464 \
+    # scipy-1.17.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+
+scikit_learn==1.6.1 \
+    --hash=sha256:e8ca8cb270fee8f1f76fa9bfd5c3507d60c6438bbee5687f81042e2bb98e5a97 \
+    # scikit_learn-1.6.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+
+xgboost==3.5.0 \
+    --hash=sha256:b5140d060cfcf4a4bddbc26675f561473c7763eb6cd7c57bb1bc27549804e750 \
+    # xgboost-3.5.0-py3-none-macosx_10_15_x86_64.whl
+
+lightgbm==4.7.0 \
+    --hash=sha256:dfc1cfe8e760387be1e7ba7a214688be21fdff96e4ed9749188f83e1877c2477 \
+    # lightgbm-4.7.0-py3-none-macosx_10_15_x86_64.whl
+
+imbalanced_learn==0.14.2 \
+    --hash=sha256:f9b81c47231aa1e3a71a1e4b3cc85b42e3b14f85e3a36922f3323c4da23605ef \
+    # imbalanced_learn-0.14.2-py3-none-any.whl
+
+shap==0.54.1 \
+    --hash=sha256:d968bdbe630271efadd913939b0745d25cd3cca07426a12fe5d38e5bc883bd8c \
+    # shap-0.54.1-cp312-abi3-macosx_10_13_x86_64.whl
+
+joblib==1.5.3 \
+    --hash=sha256:5fc3c5039fc5ca8c0276333a188bbd59d6b7ab37fe6632daa76bc7f9ec18e713 \
+    # joblib-1.5.3-py3-none-any.whl
+
+threadpoolctl==3.8.0 \
+    --hash=sha256:f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da \
+    # threadpoolctl-3.8.0-py3-none-any.whl
